@@ -31,15 +31,15 @@
 		<dc:title id="title">A Princess of Mars</dc:title>
 		<meta property="file-as" refines="#title">Princess of Mars, A</meta>
 		<dc:subject id="subject-1">Carter, John (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Dejah Thoris (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-3">Princesses--Fiction</dc:subject>
-		<dc:subject id="subject-4">Mars (Planet)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Dejah Thoris (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Princesses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008109301</meta>
+		<dc:subject id="subject-4">Mars (Planet)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008115817</meta>
 		<meta property="schema:genre">Fantasy</meta>
